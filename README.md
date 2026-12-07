@@ -1,1 +1,29 @@
-# Portfolio-Website
+# Varun Mangwani — Portfolio Website
+
+A responsive, single-page developer portfolio built with plain HTML, CSS, and JavaScript. The navigation, typography, cards, buttons, gradients, decorative graphics, responsive layout, scroll reveals, and interactions are coded. The only raster image is the portrait artwork used in the hero section; it is not a screenshot of the website.
+
+## Run locally
+
+From this folder:
+
+```bash
+python -m http.server 8000
+```
+
+Then open <http://localhost:8000>.
+
+## Files
+
+- `index.html` — semantic page structure and portfolio content
+- `style.css` — visual system, page layout, responsive styles, and animations
+- `script.js` — mobile navigation, active section tracking, reveal-on-scroll, and copy-profile action
+- `varun-hero.webp` — portrait visual used in the hero section
+
+## Customize
+
+- Update text and project details in `index.html`.
+- Update colors in the `:root` variables at the top of `css/style.css`.
+- Replace `assets/varun-hero.webp` with a portrait image of your choice, keeping the same filename or changing the image path in `index.html`.
+- Update the GitHub URL in `index.html` and `js/script.js` if the profile address changes.
+
+No framework or build step is required.
