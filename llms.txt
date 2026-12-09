@@ -1,0 +1,17 @@
+# Varun Mangwani
+
+> Portfolio of Varun Mangwani, an AI enthusiast and software developer who builds practical digital products, web applications, and AI-powered systems.
+
+The portfolio presents Varun's projects, technical skills, and highlights. It describes his recognition and activities at Aryan College, including a Best Presenter recognition and a generative AI tools workshop, and his IT Head / Team Lead role at BizHub.
+
+## Portfolio
+
+- [Home and profile](https://varun.runs-on.dev/)
+- [Projects](https://varun.runs-on.dev/#projects)
+- [Skills](https://varun.runs-on.dev/#skills)
+- [Experience and highlights](https://varun.runs-on.dev/#highlights)
+- [Contact](https://varun.runs-on.dev/#contact)
+
+## Public profile
+
+- [GitHub](https://github.com/Varun-Mangwani)
