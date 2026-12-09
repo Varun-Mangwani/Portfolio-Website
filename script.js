@@ -121,3 +121,40 @@ copyButton.addEventListener('click', async () => {
     copyFeedback.textContent = 'Clipboard access is unavailable in this browser.';
   }
 });
+
+ (() => {
+      const buttons = [...document.querySelectorAll('[data-filter]')];
+      const search = document.getElementById('project-search');
+      const cards = [...document.querySelectorAll('[data-project]')];
+      const groups = [...document.querySelectorAll('.category')];
+      const empty = document.getElementById('no-results');
+      let activeFilter = 'all';
+
+      function updateProjects() {
+        const term = search.value.trim().toLowerCase();
+        let visibleCount = 0;
+
+        cards.forEach(card => {
+          const matchesCategory = activeFilter === 'all' || card.dataset.kind === activeFilter;
+          const haystack = (card.dataset.search + ' ' + card.innerText).toLowerCase();
+          const matchesSearch = !term || haystack.includes(term);
+          const visible = matchesCategory && matchesSearch;
+          card.hidden = !visible;
+          if (visible) visibleCount++;
+        });
+
+        groups.forEach(group => {
+          const hasVisibleCard = [...group.querySelectorAll('[data-project]')].some(card => !card.hidden);
+          group.hidden = !hasVisibleCard;
+        });
+        empty.style.display = visibleCount ? 'none' : 'block';
+      }
+
+      buttons.forEach(button => button.addEventListener('click', () => {
+        activeFilter = button.dataset.filter;
+        buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+        updateProjects();
+      }));
+      search.addEventListener('input', updateProjects);
+      updateProjects();
+    })();

@@ -36,8 +36,7 @@ button { font: inherit; }
 .site-header { position: sticky; top: 0; z-index: 1000; height: var(--nav-height); border-bottom: 1px solid rgba(116, 149, 205, .16); background: rgba(4, 7, 14, .82); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); }
 .nav-wrap { width: min(calc(100% - 64px), 1440px); height: 100%; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
 .brand { display: inline-flex; align-items: center; gap: 11px; min-width: 180px; text-decoration: none; }
-.brand-mark { width: 39px; height: 39px; display: grid; place-items: center; position: relative; border: 1.5px solid rgba(51, 160, 255, .75); border-radius: 11px 3px 11px 3px; color: #eaf6ff; font: 700 18px/1 'Space Grotesk', sans-serif; letter-spacing: -3px; transform: skew(-8deg); box-shadow: inset 0 0 18px rgba(38, 143, 255, .12), 0 0 20px rgba(29, 128, 255, .12); }
-.brand-mark span { color: var(--blue); }
+.brand-logo { display: block; width: 39px; height: 39px; flex: 0 0 auto; }
 .brand-name { font: 700 15px/1 'Space Grotesk', sans-serif; letter-spacing: .13em; }
 .brand-name span { color: var(--blue); }
 .primary-nav { display: flex; align-items: center; justify-content: center; gap: clamp(18px, 2.5vw, 38px); height: 100%; }
@@ -274,7 +273,7 @@ h1, h2, h3, p { overflow-wrap: break-word; }
 .copy-feedback { min-height: 20px; margin: 14px 0 0; color: #63ddb9; font-size: 11px; }
 .site-footer { border-top: 1px solid rgba(123, 151, 197, .14); background: #04060b; }
 .footer-inner { width: min(calc(100% - 64px), var(--max)); min-height: 88px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-.footer-brand { min-width: auto; }.footer-brand .brand-mark { width: 31px; height: 31px; font-size: 14px; border-radius: 9px 3px 9px 3px; }.footer-brand .brand-name { font-size: 12px; }
+.footer-brand { min-width: auto; }.footer-brand .brand-logo { width: 31px; height: 31px; }.footer-brand .brand-name { font-size: 12px; }
 .footer-inner p, .copyright { margin: 0; color: #718099; font-size: 10px; }
 
 /* Motion and responsive behavior */
@@ -334,7 +333,7 @@ h1, h2, h3, p { overflow-wrap: break-word; }
 @media (max-width: 600px) {
   :root { --nav-height: 64px; }
   .nav-wrap { width: calc(100% - 28px); gap: 12px; }
-  .brand-mark { width: 35px; height: 35px; font-size: 16px; }.brand-name { font-size: 13px; }
+  .brand-logo { width: 35px; height: 35px; }.brand-name { font-size: 13px; }
   .nav-cta { display: none; }
   .hero { min-height: 760px; min-height: max(760px, calc(100svh - var(--nav-height))); }
   .hero-content { width: calc(100% - 38px); margin-left: 19px; padding-top: 70px; }
