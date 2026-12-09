@@ -12,6 +12,11 @@ The portfolio presents Varun's projects, technical skills, and highlights. It de
 - [Experience and highlights](https://varun.runs-on.dev/#highlights)
 - [Contact](https://varun.runs-on.dev/#contact)
 
+## Photos
+
+- [Portrait of Varun Mangwani wearing glasses and headphones outdoors](https://varun.runs-on.dev/images/varun-mangwani-portrait.webp)
+- [Varun Mangwani standing below a hilltop fort](https://varun.runs-on.dev/images/varun-mangwani-jaipur-fort.webp)
+
 ## Public profile
 
 - [GitHub](https://github.com/Varun-Mangwani)

@@ -1,6 +1,6 @@
 # Varun Mangwani — Portfolio Website
 
-A responsive, single-page developer portfolio built with plain HTML, CSS, and JavaScript. The navigation, typography, cards, buttons, gradients, decorative graphics, responsive layout, scroll reveals, and interactions are coded. The only raster image is the portrait artwork used in the hero section; it is not a screenshot of the website.
+A responsive, single-page developer portfolio built with plain HTML, CSS, and JavaScript. The navigation, typography, cards, buttons, gradients, decorative graphics, responsive layout, scroll reveals, and interactions are coded. Raster images are used for the hero artwork and the photo gallery.
 
 ## Run locally
 
@@ -18,6 +18,7 @@ Then open <http://localhost:8000>.
 - `style.css` — visual system, page layout, responsive styles, and animations
 - `script.js` — mobile navigation, active section tracking, reveal-on-scroll, and copy-profile action
 - `varun-hero.webp` — portrait visual used in the hero section
+- `images/` — optimized WebP photos displayed in the portfolio gallery; original PNG files are retained
 - `robots.txt` and `sitemap.xml` — search crawler instructions and the canonical public page
 - `llms.txt` — concise, factual site summary for AI systems
 
