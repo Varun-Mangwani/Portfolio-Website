@@ -52,35 +52,37 @@ if (hero && heroVisual && window.matchMedia('(pointer: fine)').matches && !windo
 }
 
 function updateHeader() {
-  header.classList.toggle('is-visible', window.scrollY > 120);
+  if (header) header.classList.toggle('is-visible', window.scrollY > 120);
 }
 
 updateHeader();
 window.addEventListener('scroll', updateHeader, { passive: true });
 
-menuToggle.addEventListener('click', () => {
-  const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
-  menuToggle.setAttribute('aria-expanded', String(!isExpanded));
-  menuToggle.setAttribute('aria-label', isExpanded ? 'Open navigation' : 'Close navigation');
-  navigation.classList.toggle('is-open', !isExpanded);
-});
-
-navigationLinks.forEach((link) => {
-  link.addEventListener('click', () => {
-    menuToggle.setAttribute('aria-expanded', 'false');
-    menuToggle.setAttribute('aria-label', 'Open navigation');
-    navigation.classList.remove('is-open');
+if (menuToggle && navigation) {
+  menuToggle.addEventListener('click', () => {
+    const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+    menuToggle.setAttribute('aria-expanded', String(!isExpanded));
+    menuToggle.setAttribute('aria-label', isExpanded ? 'Open navigation' : 'Close navigation');
+    navigation.classList.toggle('is-open', !isExpanded);
   });
-});
 
-document.addEventListener('keydown', (event) => {
-  if (event.key === 'Escape') {
-    menuToggle.setAttribute('aria-expanded', 'false');
-    menuToggle.setAttribute('aria-label', 'Open navigation');
-    navigation.classList.remove('is-open');
-    menuToggle.focus();
-  }
-});
+  navigationLinks.forEach((link) => {
+    link.addEventListener('click', () => {
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Open navigation');
+      navigation.classList.remove('is-open');
+    });
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Open navigation');
+      navigation.classList.remove('is-open');
+      menuToggle.focus();
+    }
+  });
+}
 
 if ('IntersectionObserver' in window) {
   const revealObserver = new IntersectionObserver((entries, observer) => {
@@ -108,19 +110,22 @@ if ('IntersectionObserver' in window) {
   document.querySelectorAll('.reveal').forEach((item) => item.classList.add('is-visible'));
 }
 
-document.querySelector('#year').textContent = new Date().getFullYear();
+const yearEl = document.querySelector('#year');
+if (yearEl) yearEl.textContent = new Date().getFullYear();
 
 const copyButton = document.querySelector('.copy-profile');
 const copyFeedback = document.querySelector('.copy-feedback');
 
-copyButton.addEventListener('click', async () => {
-  try {
-    await navigator.clipboard.writeText(copyButton.dataset.copy);
-    copyFeedback.textContent = 'Profile link copied.';
-  } catch {
-    copyFeedback.textContent = 'Clipboard access is unavailable in this browser.';
-  }
-});
+if (copyButton && copyFeedback) {
+  copyButton.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(copyButton.dataset.copy);
+      copyFeedback.textContent = 'Profile link copied.';
+    } catch {
+      copyFeedback.textContent = 'Clipboard access is unavailable in this browser.';
+    }
+  });
+}
 
  (() => {
       const buttons = [...document.querySelectorAll('[data-filter]')];
@@ -128,6 +133,7 @@ copyButton.addEventListener('click', async () => {
       const cards = [...document.querySelectorAll('[data-project]')];
       const groups = [...document.querySelectorAll('.category')];
       const empty = document.getElementById('no-results');
+      if (!search || !empty || !cards.length) return;
       let activeFilter = 'all';
 
       function updateProjects() {

@@ -1,17 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://varun.runs-on.dev/</loc>
+    <loc>https://varun.dpdns.org/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>1.0</priority>
     <image:image>
-      <image:loc>https://varun.runs-on.dev/images/varun-mangwani-portrait.webp</image:loc>
-      <image:caption>Portrait of Varun Mangwani wearing glasses and headphones outdoors.</image:caption>
-      <image:title>Varun Mangwani portrait</image:title>
+      <image:loc>https://varun.dpdns.org/assets/varun-mangwani-professional-portrait.webp</image:loc>
+      <image:title>Varun Mangwani</image:title>
+      <image:caption>Varun Mangwani, AI-powered software developer from Ajmer, Rajasthan, India.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://varun.dpdns.org/about-varun-mangwani</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://varun.dpdns.org/assets/varun-mangwani-professional-portrait.webp</image:loc>
+      <image:title>Varun Mangwani – Professional Portrait</image:title>
+      <image:caption>Varun Mangwani, BCA student and software developer at Aryan College, Ajmer, Rajasthan.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://varun.runs-on.dev/images/varun-mangwani-jaipur-fort.webp</image:loc>
-      <image:caption>Varun Mangwani standing below a hilltop fort.</image:caption>
-      <image:title>Varun Mangwani at a hilltop fort</image:title>
+      <image:loc>https://varun.dpdns.org/assets/varun_mangwani_brand_board.webp</image:loc>
+      <image:title>Varun Mangwani – Official Brand Board</image:title>
+      <image:caption>Official visual identity and brand mark of software developer Varun Mangwani.</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://varun.dpdns.org/varun_experience</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://varun.dpdns.org/varun_awards_certificates</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://varun.dpdns.org/varun_language_showcase</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>
