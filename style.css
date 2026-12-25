@@ -479,3 +479,15 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--cyan); outline-
   .portrait-shade { background: linear-gradient(90deg, #05070d 0%, rgba(5,7,13,.5) 28%, transparent 76%), linear-gradient(0deg, #05070d 0%, transparent 42%); }
   .scroll-cue { left: 19px; }
 }
+
+#home {
+  min-height: 100svh;
+  min-height: 100dvh;
+}
+
+@media (max-width: 600px) {
+  #home .hero-content {
+    padding-top: clamp(24px, 8svh, 68px);
+    padding-bottom: clamp(20px, 4svh, 40px);
+  }
+}
