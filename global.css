@@ -3478,6 +3478,157 @@
    }
  }
 
+ /* Shared accessibility and visual-system overrides */
+ body,
+ button,
+ input {
+   font-family: "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+ }
+
+ h1,
+ h2,
+ h3,
+ h4,
+ h5,
+ h6,
+ .brand-name,
+ .award-card h3,
+ .info-copy h3,
+ .cert-card h3,
+ .ebc-card h2,
+ .ebc-card h3,
+ .ebc-participation h2,
+ .ebc-participation h3 {
+   font-family: "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+ }
+
+ .eyebrow,
+ .section-kicker,
+ .ebc-kicker,
+ .project-overline,
+ .highlight-overline {
+   min-height: 12px;
+   font-size: 12px;
+   line-height: 1.5;
+   text-transform: none;
+ }
+
+ .hero-meta,
+ .hero-description,
+ .cert-card p,
+ .award-card > p:not(.highlight-overline),
+ .award-supporting-copy,
+ .footer-inner p,
+ .copyright,
+ .info-copy .meta,
+ .ebc-meta,
+ .cert-card .kind {
+   font-size: 12px;
+ }
+
+ .info-copy .meta,
+ .ebc-meta,
+ .cert-card .kind {
+   text-transform: none;
+ }
+
+ .ebc-icon {
+   flex-basis: 56px;
+   width: 56px;
+   height: 56px;
+   border-radius: 14px;
+   font-size: 20px;
+ }
+
+ .project-link {
+   min-height: 44px;
+   padding: 10px 14px;
+   border-radius: 10px;
+   font-size: 12px;
+ }
+
+ .project-link,
+ .ebc-card,
+ .cert-card,
+ .info-card,
+ .skill-card,
+ .award-card,
+ .stat-card {
+   border-radius: 16px;
+ }
+
+ .projects-catalog .hero h2,
+ .languages-shell .hero h2,
+ .intro h2,
+ #awards-title {
+   max-width: 800px;
+   margin: 0;
+   font-size: clamp(2.8rem, 7vw, 5.6rem);
+   line-height: 0.99;
+   letter-spacing: -0.065em;
+   white-space: normal;
+ }
+
+ .languages-shell .hero h2 {
+   max-width: none;
+ }
+
+ .ebc-card h2,
+ .ebc-card h3,
+ .ebc-participation h2,
+ .ebc-participation h3 {
+   font-size: 18px;
+   line-height: 1.35;
+ }
+
+ .ebc-card h2,
+ .ebc-card h3 {
+   margin: 0 0 9px;
+ }
+
+ .visual-stage .orbit-three,
+ .visual-stage .orbit-dot,
+ .visual-stage .spark,
+ .visual-stage .tech-float.t-cpp,
+ .visual-stage .tech-float.t-code {
+   display: none;
+ }
+
+ .visual-stage .code-window {
+   opacity: 0.82;
+ }
+
+ @media (max-width: 760px) {
+   .eyebrow,
+   .section-kicker,
+   .ebc-kicker,
+   .project-overline,
+   .highlight-overline,
+   .hero-meta,
+   .cert-card p,
+   .footer-inner p,
+   .copyright,
+   .info-copy .meta,
+   .ebc-meta,
+   .cert-card .kind {
+     font-size: 12px;
+   }
+
+   .ebc-icon {
+     flex-basis: 52px;
+     width: 52px;
+     height: 52px;
+     font-size: 18px;
+   }
+
+   .projects-catalog .hero h2,
+   .languages-shell .hero h2,
+   .intro h2,
+   #awards-title {
+     font-size: clamp(2.75rem, 12vw, 4.25rem);
+   }
+ }
+
  @media (prefers-reduced-motion:reduce) {
 
    *,
