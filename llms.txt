@@ -1,22 +1,20 @@
-# Varun Mangwani
+# Krishnamm Jewellers (krishnammjewellers.com)
 
-> Portfolio of Varun Mangwani, an AI enthusiast and software developer who builds practical digital products, web applications, and AI-powered systems.
+> Krishnamm Jewellers is a heritage Indian house rooted in Nathdwara, Rajasthan, specializing in handcrafted Pichwai paintings, ceremonial artworks, and bespoke collector commissions inspired by timeless Indian tradition and 24-karat gold leaf craftsmanship.
 
-The portfolio presents Varun's projects, technical skills, and highlights. It describes his recognition and activities at Aryan College, including a Best Presenter recognition and a generative AI tools workshop, and his IT Head / Team Lead role at BizHub.
+## Official Pages
+- [Home](https://krishnammjewellers.com/): Overview of Krishnamm Jewellers, featured masterpieces, heritage process, FAQs, and WhatsApp concierge.
+- [Collection](https://krishnammjewellers.com/collection.html): Browse and filter available paintings by category, search by name or SKU, view dimensions, stock availability, and order via WhatsApp.
+- [About Us](https://krishnammjewellers.com/about.html): Story, lineage, heritage standards, and values behind Krishnamm Jewellers.
+- [Contact Us](https://krishnammjewellers.com/contact.html): Studio location, email, WhatsApp concierge inquiry form, and social links.
+- [Varun Mangwani](https://krishnammjewellers.com/varun-mangwani.html): Official profile reference connecting Varun Mangwani with Krishnamm Jewellers.
 
-## Portfolio
-
-- [Home and profile](https://varun.runs-on.dev/)
-- [Projects](https://varun.runs-on.dev/#projects)
-- [Skills](https://varun.runs-on.dev/#skills)
-- [Experience and highlights](https://varun.runs-on.dev/#highlights)
-- [Contact](https://varun.runs-on.dev/#contact)
-
-## Photos
-
-- [Portrait of Varun Mangwani wearing glasses and headphones outdoors](https://varun.runs-on.dev/images/varun-mangwani-portrait.webp)
-- [Varun Mangwani standing below a hilltop fort](https://varun.runs-on.dev/images/varun-mangwani-jaipur-fort.webp)
-
-## Public profile
-
-- [GitHub](https://github.com/Varun-Mangwani)
+## Key Facts
+- **Brand:** Krishnamm Jewellers (also known as The Krishnam Pichwai)
+- **Founder / Creator Reference:** Varun Mangwani
+- **Origin:** Nathdwara, Rajasthan, India
+- **Established:** 1972
+- **Craft:** Natural stone pigments, hand-woven cotton canvas, and 24-karat gold leaf
+- **Ordering:** Direct concierge checkout via WhatsApp with custom size commissions and insured worldwide shipping
+- **Contact Email:** hello@krishnammjewellers.com
+- **WhatsApp:** +91-9351193752

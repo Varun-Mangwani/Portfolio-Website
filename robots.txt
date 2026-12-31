@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 
+# Search & AI Answer Engine Crawlers
 User-agent: Googlebot
 Allow: /
 
@@ -13,4 +14,10 @@ Allow: /
 User-agent: GPTBot
 Allow: /
 
-Sitemap: https://varun.dpdns.org/sitemap.xml
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://krishnammjewellers.com/sitemap.xml
